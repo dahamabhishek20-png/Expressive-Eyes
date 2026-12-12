@@ -38,3 +38,7 @@ Windows 10 or Windows 11 (64-bit) and the Microsoft Edge WebView2 Runtime, which
 
 5.Windows or my antivirus warned about the installer.
 New installers often trigger a warning. Check that the file is ExpressiveEyes_Setup_v1.1.2_x64.exe and that the publisher is Abhishek K.d.d. before you allow it, and only download it from this page.
+
+
+*Made especially for music lovers*
+Music is the main event. Whatever you play, it lives in the island with its album art, a live audio meter and glowing synced lyrics, so you never have to leave the window you’re working in.
