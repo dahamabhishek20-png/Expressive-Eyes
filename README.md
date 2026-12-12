@@ -1,4 +1,4 @@
-# expressive-eyes-releases
+# Expressive-Eyes
 <img width="993" height="844" alt="image" src="https://github.com/user-attachments/assets/d2b50178-5fb0-44e7-a19b-a65096f1830a" />
 
 Expressive Eyes sits at the top of your screen with glowing eyes at rest, music controls while you listen, synced lyrics when you want to sing along, and alerts when Wi-Fi or Bluetooth devices connect. Made especially for music lovers.
