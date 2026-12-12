@@ -7,7 +7,9 @@ Expressive Eyes sits at the top of your screen with glowing eyes at rest, music 
 What It Does
 
 • Glowing Eyes at Rest: Displays animated eyes at the top of your screen when nothing is playing.
+
 • Music & Lyrics Modes: Shows playback controls and synced lyrics while listening through Spotify, Apple Music, browser YouTube, or other Windows media players.
+
 • Device Alerts: Pops up notifications when Wi-Fi or Bluetooth devices connect
 
 <img width="1265" height="825" alt="image" src="https://github.com/user-attachments/assets/4a8faec4-bbc7-4141-acbe-b8b646f2587b" />
